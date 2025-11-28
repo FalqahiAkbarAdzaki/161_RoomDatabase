@@ -1,4 +1,17 @@
-package com.example.a161_roomdatabase.view.route
+package com.example.myroomsatuview.route
 
-object DestinasiEntry {
+import com.example.myroomsatu.R
+import com.example.myroomsatu.view.route.DestinasiNavigasi
+
+object DestinasiEntry: DestinasiNavigasi {
+    override val route = "item_entry"
+    override val titleRes = R.string.entry_siswa
+}package com.example.myroomsatuview.route
+
+import com.example.myroomsatu.R
+import com.example.myroomsatu.view.route.DestinasiNavigasi
+
+object DestinasiEntry: DestinasiNavigasi {
+    override val route = "item_entry"
+    override val titleRes = R.string.entry_siswa
 }
